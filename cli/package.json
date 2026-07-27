@@ -45,14 +45,14 @@
   },
   "dependencies": {
     "@inquirer/prompts": "^8.3.2",
-    "chalk": "^5.4.0",
-    "degit": "^2.8.4",
+    "chalk": "^6.0.0",
+    "degit": "^3.6.3",
     "ora": "^9.3.0"
   },
   "devDependencies": {
-    "@types/node": "^25.5.0",
+    "@types/node": "^26.1.1",
     "tsx": "^4.19.0",
-    "typescript": "^6.0.2",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.1"
   }
 }
